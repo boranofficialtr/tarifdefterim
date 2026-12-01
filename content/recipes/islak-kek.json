@@ -1,0 +1,11 @@
+{
+  "title": "Islak Kek",
+  "category": "Tatlı",
+  "image": "/assets/uploads/ıslakkek.jpeg",
+  "time": "45 dakika",
+  "difficulty": "Kolay",
+  "ingredients": [
+    "3 adet yumurta (oda sıcaklığında)"
+  ],
+  "featured": false
+}
