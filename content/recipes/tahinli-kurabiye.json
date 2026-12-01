@@ -1,0 +1,24 @@
+{
+  "title": "Tahinli Kurabiye",
+  "category": "Hamur işi",
+  "image": "/assets/uploads/images.jpg",
+  "time": "30 dk",
+  "difficulty": "Kolay",
+  "ingredients": [
+    "18 adet baklavalık yufka (ben ince ve yumuşak olanı kullandım)",
+    "600 gr tahin",
+    "1 su bardağı sıvıyağ",
+    "1,5 su bardağı şeker",
+    "2,5 su bardağı ceviz"
+  ],
+  "steps": [
+    "Tahin, şeker ve sıvı yağı bir kapta iyice karıştırıyoruz.",
+    "Her rulo için 2 adet yufka kullanıyoruz.",
+    "İki kat yufkanın üzerine hazırladığımız harçtan güzelce sürüyoruz.",
+    "Yufkaları rulo şeklinde sarıyoruz.",
+    "Hazırladığımız ruloları dilimleyerek kesiyoruz.",
+    "Yağlı kâğıt serdiğimiz fırın tepsisine diziyoruz.",
+    "Önceden 180 derece ısıtılmış fırında yaklaşık 30 dakika pişiriyoruz.",
+    "Tatlımız soğuduktan sonra üzerine pudra şekeri serpiyoruz."
+  ]
+}
