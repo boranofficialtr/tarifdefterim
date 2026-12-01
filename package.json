@@ -1,0 +1,12 @@
+{
+  "name": "tarifdefterim",
+  "private": true,
+  "scripts": {
+    "build:recipes": "node scripts/build-recipes.mjs",
+    "dev": "npm run build:recipes && wrangler dev",
+    "deploy": "npm run build:recipes && wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
