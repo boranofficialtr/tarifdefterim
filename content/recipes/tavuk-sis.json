@@ -1,0 +1,36 @@
+{
+  "title": "Tavuk Şiş",
+  "category": "Yemek",
+  "image": "/assets/uploads/sirri-sosunda-lokum-gibi-tavuk-sis-tarifi-599a29f0-c23f-4ac3-ade3-bc37a3533f73.avif",
+  "time": "30-40 dk",
+  "servings": "4",
+  "difficulty": "Orta",
+  "description": "Çöp şişleri kullanmadan yarım saat kadar önce suda bekletin fırında yanmasınlar!",
+  "ingredients": [
+    "1 kg kemiksiz tavuk pirzola veya tercihen tavuk göğsü",
+    "2 soğan",
+    "2 biber",
+    "Çöp şiş"
+  ],
+  "steps": [
+    "Marine malzemelerini bir kapta güzelce karıştırın.",
+    "Küp küp doğradığınız tavukları sosun içerisine ekleyin ve iyice harmanlayın.",
+    "Tavukları en az 4-5 saat boyunca sosun içinde marine edin.",
+    "Marine olan tavukları şişlere dizin. Aralarına soğan ve biber parçaları ekleyin.",
+    "Hazırladığınız tavuk şişleri fırın tepsisine yerleştirin.",
+    "Önceden ısıtılmış 220 derece fırında yaklaşık 30-40 dakika pişirin.",
+    "Tavukların güzelce piştiğinden emin olduktan sonra fırından alın."
+  ],
+  "sections": [
+    {
+      "title": "Marinasyon",
+      "ingredients": [
+        "Yarım çay bardağı sıvıyağ",
+        "1 su bardağı süt",
+        "1 yemek kaşığı salça",
+        "2 diş sarımsak ( ezip ekliyoruz )",
+        "Tuz , toz biber , kekik , karabiber , pulbiber, köri , tavuk baharatı"
+      ]
+    }
+  ]
+}
