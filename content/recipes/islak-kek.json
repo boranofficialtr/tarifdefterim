@@ -21,5 +21,21 @@
     "İçine süt ve sıvıyağı da ekleyin, çırpın.",
     "Ayrı bir kapta un, kabartma tozu ve kakaoyu harmanlayıp bu karışıma ekleyin. Güzelce karışana ve topaklar kalmayana dek çırpın. (Çok sıvı bir karışım olacak, ekstra un eklemeyin)",
     "Kalıbınıza dökün ve fırında 45 dakika pişirin. Pişmeye 10 dakika kala sosunu hazırlayın."
+  ],
+  "sections": [
+    {
+      "title": "Sosu İçin",
+      "ingredients": [
+        "150 gr (3/4 su bardağı) toz şeker",
+        "240 ml (1 su bardağı) süt",
+        "2 yemek kaşığı kakao",
+        "100 ml (yarım su bardağı) sıvı yağ"
+      ],
+      "steps": [
+        "Orta boy bir tencerede tüm malzemeleri kaynayana dek çırpma teli ile karıştırın.",
+        "Kekiniz fırından çıkar çıkmaz önce eşit şekilde dilimleyin sonra sıcak sosunu dökün.",
+        "Sosu emip kekiniz ılınınca tadına varın. :)"
+      ]
+    }
   ]
 }
