@@ -1,5 +1,18 @@
 {
   "title": "Poğaça",
   "category": "Hamur işi",
-  "description": "asda"
+  "description": "asda",
+  "ingredients": [
+    "as",
+    "sa"
+  ],
+  "sections": [
+    {
+      "title": "denemeee",
+      "ingredients": [
+        "1",
+        "2"
+      ]
+    }
+  ]
 }
