@@ -1,0 +1,45 @@
+{
+  "title": "Pırasalı Börek",
+  "category": "Hamur işi",
+  "image": "/assets/uploads/pirasali-borek-yan.CZLX6oyY_1BEhIw.jpg",
+  "time": "30dk",
+  "difficulty": "Orta",
+  "ingredients": [
+    "5 adet yufka"
+  ],
+  "steps": [
+    "Öncelikle iç harcı hazırlayın. Yağı tavaya alın.",
+    "İnce ince doğranmış pırasaları ekleyip birkaç dakika soteleyin.",
+    "Rendelenmiş havucu ilave edin ve 2 dakika daha soteleyin.",
+    "Baharatları ekleyip güzelce karıştırın.",
+    "İç harcı soğumaya bırakın.",
+    "Yufkalardan birini tezgâha serin ve üzerine sos karışımından sürün.",
+    "Yufkayı dört eşit parçaya bölün.",
+    "Her parçanın üzerine soğuyan iç harçtan yaklaşık 2 yemek kaşığı koyun.",
+    "Uzun kenarından başlayarak rulo şeklinde sarın.",
+    "Hazırladığınız ruloları kendi etrafında dolayarak gül şekli verin.",
+    "Börekleri pişirme kâğıdı serilmiş fırın tepsisine hafif aralıklarla dizin.",
+    "Üzerlerine kalan sostan sürün.",
+    "Önceden ısıtılmış 180 derece fırında, üzerleri güzelce kızarana kadar pişirin.",
+    "İkram etmeden önce böreklerin fırın tepsisinde soğumasını bekleyin."
+  ],
+  "sections": [
+    {
+      "title": "İç Harç",
+      "ingredients": [
+        "1 çay bardağı sıvıyağ",
+        "1 kg pırasa",
+        "1 adet havuç",
+        "1 er çay kaşığı kimyon, karabiber, pulbiber",
+        "1 tatlı kaşığı tuz"
+      ]
+    },
+    {
+      "title": "Sosu İçin",
+      "ingredients": [
+        "1,5 su bardağı süt",
+        "Yarım su bardağı sıvıyağ"
+      ]
+    }
+  ]
+}
