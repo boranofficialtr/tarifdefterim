@@ -1,0 +1,63 @@
+{
+  "title": "Cocostar Pasta",
+  "category": "Tatlı",
+  "image": "/assets/uploads/91286-1250x833.webp",
+  "ingredients": [
+    "2 yumurta",
+    "1 çay bardağı şeker",
+    "1 çay bardağı süt",
+    "2 yemek kaşığı kakao",
+    "1 paket kabartma tozu",
+    "1 paket vanilya",
+    "1 su bardağı elenmiş un",
+    "Keki Islatmak İçin; 1 su bardağı süt"
+  ],
+  "steps": [
+    "İlk olarak kelepçeli kalıbımızın tabanını pişirme kâğıdı ile kaplayalım.",
+    "Çırpma kabına yumurta ve şekeri alarak beyazlaşıncaya kadar çırpalım.",
+    "1 çay bardağı sütü ekleyelim.",
+    "Un, kakao, vanilya ve kabartma tozunu eleyerek karışıma ilave edelim.",
+    "Tüm malzemeler güzelce karışıncaya kadar çırpalım.",
+    "Kek hamurumuzu kelepçeli kalıba boşaltalım.",
+    "Önceden ısıtılmış 170°C fırında yaklaşık 25-30 dakika pişirelim.",
+    "Fırından aldığımız keki soğumaya bırakalım."
+  ],
+  "sections": [
+    {
+      "title": "Üzeri İçin",
+      "ingredients": [
+        "1 paket krem şanti",
+        "1,5 çay bardağı süt",
+        "1,5 su bardağı Hindistan cevizi",
+        "1 tepeleme yemek kaşığı pudra şekeri"
+      ],
+      "steps": [
+        "Krem şantiyi süt ile koyulaşıncaya kadar çırpalım.",
+        "Hindistan cevizi ve pudra şekerini ekleyerek güzelce karıştıralım."
+      ]
+    },
+    {
+      "title": "Çikolata Ganajı İçin",
+      "ingredients": [
+        "200 ml sıvı krema",
+        "160 gr çikolata (80 gr sütlü çikolata, 80 gr bitter çikolata)"
+      ],
+      "steps": [
+        "Sıvı kremayı kaynama noktasına gelinceye kadar ısıtalım.",
+        "Çikolatayı ekleyerek eriyinceye kadar karıştıralım."
+      ]
+    },
+    {
+      "title": "Pastanın Birleştirilmesi",
+      "steps": [
+        "Soğuyan kekimizin üzerine sütümüzü gezdirerek ıslatalım.",
+        "Hazırladığımız Hindistan cevizli karışımı kekimizin üzerine tamamen düz olacak şekilde yayalım.",
+        "İyice soğumuş olan çikolata ganajını pastamızın üzerine dökelim.",
+        "Pastamızı en az 3-4 saat buzdolabında dinlendirelim.",
+        "Kalıptan çıkarmadan önce fön makinesiyle 1-2 dakika ısıtalım.",
+        "Kalıbı yavaşça çıkaralım. Çıkmayan yerlere biraz daha fön tutarak kolayca ayrılmasını sağlayalım.",
+        "Son olarak pastamızı dilediğimiz gibi süsleyerek servis edelim."
+      ]
+    }
+  ]
+}
