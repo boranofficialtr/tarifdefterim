@@ -13,12 +13,7 @@
     "1 tatlı kaşığı tuz",
     "1,5 çay kaşığı pul biber",
     "1/2 çay kaşığı kekik",
-    "1/2 çay kaşığı karabiber",
-    "1 tatlı kaşığı tereyağı",
-    "1 yemek kaşığı domates salçası",
-    "1/2 yemek kaşığı biber salçası",
-    "2 - 3 yemek kaşığı ayçiçek yağı",
-    "1/2 çay bardağı su"
+    "1/2 çay kaşığı karabiber"
   ],
   "steps": [
     "İç harcı için tüm malzemeleri iyice yoğurup hazırlayın.",
@@ -29,5 +24,17 @@
     "Hazırladığınız salçalı sosu beytilerin üzerine sürün.",
     "Önceden ısıtılmış 190°C fırında pişirin.",
     "Servis etmeden önce üzerine kızdırılmış tereyağı dökün."
+  ],
+  "sections": [
+    {
+      "title": "Sosu için",
+      "ingredients": [
+        "1 tatlı kaşığı tereyağı",
+        "1 yemek kaşığı domates salçası",
+        "1/2 yemek kaşığı biber salçası",
+        "2 - 3 yemek kaşığı ayçiçek yağı",
+        "1/2 çay bardağı su"
+      ]
+    }
   ]
 }
