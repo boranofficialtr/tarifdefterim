@@ -1,0 +1,33 @@
+{
+  "title": "Beyti Kebabı",
+  "category": "Yemek",
+  "image": "/assets/uploads/images (1).jpg",
+  "servings": "4",
+  "difficulty": "Orta",
+  "description": "Servis ederken; kızdırılmış tereyağı, yoğurt, közlenmiş biber",
+  "ingredients": [
+    "500 gram orta yağlı kıyma (dana kuzu karışık)",
+    "1 soğan",
+    "1 kapya biber",
+    "1 yeşil biber",
+    "1 tatlı kaşığı tuz",
+    "1,5 çay kaşığı pul biber",
+    "1/2 çay kaşığı kekik",
+    "1/2 çay kaşığı karabiber",
+    "1 tatlı kaşığı tereyağı",
+    "1 yemek kaşığı domates salçası",
+    "1/2 yemek kaşığı biber salçası",
+    "2 - 3 yemek kaşığı ayçiçek yağı",
+    "1/2 çay bardağı su"
+  ],
+  "steps": [
+    "İç harcı için tüm malzemeleri iyice yoğurup hazırlayın.",
+    "Kıyma harcını lavaşın üzerine bastırarak yayın.",
+    "Lavaşı sıkıca sarıp dilimleyin.",
+    "Sos için tereyağında salçaları kavurun.",
+    "Ayçiçek yağını ekleyin ve su ilave ederek sosun kıvamını açın.",
+    "Hazırladığınız salçalı sosu beytilerin üzerine sürün.",
+    "Önceden ısıtılmış 190°C fırında pişirin.",
+    "Servis etmeden önce üzerine kızdırılmış tereyağı dökün."
+  ]
+}
